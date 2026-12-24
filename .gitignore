@@ -1,0 +1,7 @@
+example/data/
+example/results/
+__pycache__/
+.pytest_cache/
+*.bed
+*.pgen
+*.regenie.gz
